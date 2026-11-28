@@ -59,7 +59,9 @@
       <nav class="main-nav" id="main-nav" aria-label="Main navigation">
         <ul>
           <li><a href="index.html">Home</a></li>
-          <li><a href="calculators/index.html">All Calculators</a></li>
+          <li><a href="calculators/index.html">Calculators</a></li>
+          <li><a href="index.html#guides">Building Guides</a></li>
+          <li><a href="index.html#materials">Materials</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
@@ -68,11 +70,129 @@
   </header>
   <main class="container">
     <section class="hero">
-      <h1>Free Home Improvement Calculators</h1>
-      <p class="lede"><strong>Free calculators for DIYers, homeowners & pros.</strong> Material quantities, project costs, and measurements for DIYers, homeowners, and pros — concrete, lumber, roofing, paint, fencing, and more. Every calculator runs 100% in your browser: no signup, no tracking of your numbers.</p>
-      <div class="search-wrap">
-        <label for="tool-filter" class="visually-hidden">Search calculators</label>
-        <input type="search" id="tool-filter" placeholder="Search calculators… (try “concrete”)" aria-label="Search calculators">
+      <div class="hero-grid">
+        <div>
+          <p class="hero-eyebrow">Free Home Improvement Calculators</p>
+          <h1>Plan your home with confidence.</h1>
+          <p class="lede"><strong>Free calculators for DIYers, homeowners &amp; pros.</strong> Material quantities, project costs, and measurements for DIYers, homeowners, and pros — concrete, lumber, roofing, paint, fencing, and more. Every calculator runs 100% in your browser: no signup, no tracking of your numbers.</p>
+          <div class="hero-cta">
+            <a class="btn primary" href="calculators/index.html">Browse calculators</a>
+            <a class="btn accent" href="calculators/concrete-calculator/index.html">Concrete Calculator</a>
+          </div>
+          <div class="search-wrap">
+            <label for="tool-filter" class="visually-hidden">Search calculators</label>
+            <input type="search" id="tool-filter" placeholder="Search calculators… (try “concrete”)" aria-label="Search calculators">
+          </div>
+        </div>
+        <figure class="hero-photo">
+          <img src="assets/photos/hero-house-framing.jpg" alt="A house under construction with timber roof framing above a concrete block foundation" width="1600" height="1109" fetchpriority="high">
+          <figcaption>Stock photo via Pexels — illustrative only, not a Dr.Building project.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section aria-labelledby="building-what">
+      <div class="section-head">
+        <h2 id="building-what">What are you building?</h2>
+        <p>Start with the job in front of you. Each group below links to the calculators and guides already on this site for that kind of work.</p>
+      </div>
+      <div class="cat-grid">
+        <div class="cat-card">
+          <h3>Concrete &amp; masonry</h3>
+          <p>Slabs, footings, posts, brick and block work.</p>
+          <ul>
+            <li><a href="calculators/concrete-calculator/index.html">Concrete Calculator</a></li>
+            <li><a href="calculators/brick-calculator/index.html">Brick Calculator</a></li>
+            <li><a href="calculators/concrete-block-calculator/index.html">Concrete Block Calculator</a></li>
+            <li><a href="calculators/mortar-calculator/index.html">Mortar Calculator</a></li>
+          </ul>
+        </div>
+        <div class="cat-card">
+          <h3>Lumber &amp; framing</h3>
+          <p>Boards, studs, joists and sheet goods.</p>
+          <ul>
+            <li><a href="calculators/board-foot-calculator/index.html">Board Foot Calculator</a></li>
+            <li><a href="calculators/wall-stud-calculator/index.html">Wall Stud Calculator</a></li>
+            <li><a href="calculators/floor-joist-calculator/index.html">Floor Joist Calculator</a></li>
+            <li><a href="calculators/plywood-calculator/index.html">Plywood Calculator</a></li>
+          </ul>
+        </div>
+        <div class="cat-card">
+          <h3>Roofing</h3>
+          <p>Shingles, pitch, gutters and roof budgets.</p>
+          <ul>
+            <li><a href="calculators/roofing-shingle-calculator/index.html">Roofing Shingle Calculator</a></li>
+            <li><a href="calculators/roof-pitch-calculator/index.html">Roof Pitch Calculator</a></li>
+            <li><a href="calculators/gutter-calculator/index.html">Gutter Calculator</a></li>
+            <li><a href="calculators/cost-to-shingle-roof/index.html">Roof Replacement Cost Estimator</a></li>
+          </ul>
+        </div>
+        <div class="cat-card">
+          <h3>Interior finishing</h3>
+          <p>Drywall, paint, tile, floors and trim.</p>
+          <ul>
+            <li><a href="calculators/drywall-calculator/index.html">Drywall Calculator</a></li>
+            <li><a href="calculators/paint-calculator/index.html">Paint Calculator</a></li>
+            <li><a href="calculators/tile-calculator/index.html">Tile Calculator</a></li>
+            <li><a href="calculators/laminate-flooring-calculator/index.html">Laminate Flooring Calculator</a></li>
+          </ul>
+        </div>
+        <div class="cat-card">
+          <h3>Outdoor &amp; landscaping</h3>
+          <p>Decks, fences, patios, lawns and beds.</p>
+          <ul>
+            <li><a href="calculators/deck-board-calculator/index.html">Deck Board Calculator</a></li>
+            <li><a href="calculators/fence-calculator/index.html">Fence Calculator</a></li>
+            <li><a href="calculators/paver-calculator/index.html">Paver Calculator</a></li>
+            <li><a href="calculators/mulch-calculator/index.html">Mulch Calculator</a></li>
+          </ul>
+        </div>
+        <div class="cat-card">
+          <h3>Cost planning</h3>
+          <p>Planning ranges to sanity-check a budget or a bid.</p>
+          <ul>
+            <li><a href="calculators/cost-to-pour-concrete-slab/index.html">Concrete Slab Cost Estimator</a></li>
+            <li><a href="calculators/cost-to-build-deck/index.html">Deck Cost Estimator</a></li>
+            <li><a href="calculators/cost-to-shingle-roof/index.html">Roof Replacement Cost Estimator</a></li>
+            <li><a href="calculators/house-construction-cost-estimator/index.html">House Construction Cost Estimator</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="popular-calcs">
+      <div class="section-head">
+        <h2 id="popular-calcs">Popular calculators</h2>
+        <p>The everyday estimators homeowners reach for first — material quantities with waste allowances built in.</p>
+      </div>
+      <div class="tool-grid">
+        <a class="tool-card" href="calculators/concrete-calculator/index.html"><h3>Concrete Calculator</h3><p>Bags of concrete &amp; cubic yards for slabs, footings &amp; posts.</p><span class="card-cta">Open calculator →</span></a>
+        <a class="tool-card" href="calculators/drywall-calculator/index.html"><h3>Drywall Calculator</h3><p>Drywall sheets for any wall area, with waste.</p><span class="card-cta">Open calculator →</span></a>
+        <a class="tool-card" href="calculators/paint-calculator/index.html"><h3>Paint Calculator</h3><p>Gallons of paint for walls, with coats.</p><span class="card-cta">Open calculator →</span></a>
+        <a class="tool-card" href="calculators/roofing-shingle-calculator/index.html"><h3>Roofing Shingle Calculator</h3><p>Shingle bundles &amp; roofing squares from roof size + pitch.</p><span class="card-cta">Open calculator →</span></a>
+        <a class="tool-card" href="calculators/deck-board-calculator/index.html"><h3>Deck Board Calculator</h3><p>Decking boards for any deck size.</p><span class="card-cta">Open calculator →</span></a>
+        <a class="tool-card" href="calculators/fence-calculator/index.html"><h3>Fence Calculator</h3><p>Pickets, posts &amp; rails for any fence run.</p><span class="card-cta">Open calculator →</span></a>
+      </div>
+    </section>
+
+    <section aria-labelledby="featured-calc">
+      <div class="featured-calc">
+        <div>
+          <p class="featured-eyebrow">Featured calculator</p>
+          <h3 id="featured-calc">Concrete Calculator</h3>
+          <p>Work out how much concrete a slab, footing or post hole needs before you order — in the units suppliers actually use.</p>
+          <ul>
+            <li>Cubic yards and cubic feet for ready-mix orders</li>
+            <li>Pre-mix bag counts by bag weight, in pounds or kilograms</li>
+            <li>Cement, sand, aggregate and water breakdowns by mix ratio</li>
+            <li>Waste allowance included, with a worked example on the page</li>
+          </ul>
+          <a class="btn accent" href="calculators/concrete-calculator/index.html">Open the Concrete Calculator</a>
+        </div>
+        <figure class="hero-photo">
+          <img src="assets/photos/workers-reviewing-plans.jpg" alt="Two construction workers in hard hats reviewing project plans on site" width="1000" height="666" loading="lazy">
+          <figcaption>Stock photo via Pexels — illustrative only, not a Dr.Building project.</figcaption>
+        </figure>
       </div>
     </section>
     <section aria-labelledby="all-calcs">
@@ -142,6 +262,55 @@
       <p><strong>Landscaping.</strong> The <a href="calculators/mulch-calculator/index.html">Mulch Calculator</a> gives you cubic yards or bag counts for beds, the <a href="calculators/gravel-calculator/index.html">Gravel Calculator</a> handles driveways and paths in yards and tons, the <a href="calculators/sod-calculator/index.html">Sod Calculator</a> counts rolls and pallets for new lawns, and the <a href="calculators/paver-calculator/index.html">Paver Calculator</a> covers patios and walkways including base gravel and sand.</p>
       <p><strong>Stairs.</strong> The <a href="calculators/stair-calculator/index.html">Stair Calculator</a> works out riser count and height, tread count, total run, and stringer length from your total rise &#8212; the layout math carpenters do before cutting a single stringer.</p>
     </section>
+    <section aria-labelledby="materials">
+      <div class="section-head">
+        <h2 id="materials">Materials resources</h2>
+        <p>Guides and calculators for the materials themselves — yields, coverage, bag counts and mix proportions.</p>
+      </div>
+      <div class="split-photo">
+        <div class="cat-card">
+          <h3>Material guides</h3>
+          <ul>
+            <li><a href="guides/how-many-bags-of-mortar-do-i-need/index.html">How many bags of mortar do I need?</a></li>
+            <li><a href="guides/how-many-bricks-do-i-need/index.html">How many bricks do I need?</a></li>
+            <li><a href="guides/how-many-sheets-of-plywood-do-i-need/index.html">How many sheets of plywood do I need?</a></li>
+            <li><a href="guides/how-much-rebar-do-i-need/index.html">How much rebar do I need?</a></li>
+            <li><a href="guides/how-much-sand-do-i-need/index.html">How much sand do I need?</a></li>
+            <li><a href="guides/how-much-siding-do-i-need/index.html">How much siding do I need?</a></li>
+          </ul>
+        </div>
+        <figure>
+          <img src="assets/photos/painting-wood.jpg" alt="A hand brushing stain onto a wooden fence board" width="900" height="597" loading="lazy">
+          <figcaption class="photo-credit">Stock photo via Pexels — illustrative only, not a Dr.Building project.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section aria-labelledby="trust">
+      <div class="section-head">
+        <h2 id="trust">How to read these numbers</h2>
+        <p>Straightforward estimating, with the assumptions stated on every page.</p>
+      </div>
+      <div class="trust-grid">
+        <div class="trust-card">
+          <h3>Runs in your browser</h3>
+          <p>Every calculator runs 100% in your browser. There is no signup, and the measurements you type are never uploaded or stored.</p>
+        </div>
+        <div class="trust-card">
+          <h3>Waste allowances included</h3>
+          <p>Material calculators build in the waste allowances pros actually use, so the number you get is the number to order.</p>
+        </div>
+        <div class="trust-card">
+          <h3>Worked examples</h3>
+          <p>Calculator pages show worked examples and the formula behind the result, so you can check the math yourself.</p>
+        </div>
+        <div class="trust-card">
+          <h3>Estimates, not quotes</h3>
+          <p>Cost estimators give planning estimates for budgeting and bid-checking — not contractor quotes. Local quotes always have the final say.</p>
+        </div>
+      </div>
+    </section>
+
     <section class="prose" aria-labelledby="who-for">
       <h2 id="who-for">Who Dr.Building is for</h2>
       <p><strong>DIY homeowners</strong> planning their first big project &#8212; the calculators answer &#8220;how much do I buy?&#8221; before the first trip to the store, and the worked examples on each page show exactly how the math works. <strong>Weekend warriors</strong> who already know the trades get a ten-second answer instead of ten minutes with a phone calculator. And <strong>pros</strong> use them for quick on-site estimates and material takeoffs when a full estimating package would be overkill.</p>
@@ -155,6 +324,10 @@
     <section class="prose" aria-labelledby="guides">
       <h2 id="guides">Project guides</h2>
       <p>In-depth guides with worked examples for the jobs our calculators cover:</p>
+      <figure class="hero-photo" style="margin:1rem 0">
+        <img src="assets/photos/blueprints-planning.jpg" alt="People reviewing architectural blueprints and measurements at a table" width="1000" height="625" loading="lazy">
+        <figcaption>Stock photo via Pexels — illustrative only, not a Dr.Building project.</figcaption>
+      </figure>
       <ul>
         <li><a href="guides/how-many-bags-of-mortar-do-i-need/index.html">How many bags of mortar do I need?</a> — bag yields, mortar types, and worked examples for brick and block walls.</li>
         <li><a href="guides/how-many-bricks-do-i-need/index.html">How many bricks do I need?</a> — bricks per square foot, single vs double wythe, and mortar.</li>
