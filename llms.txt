@@ -1,0 +1,25 @@
+# Dr.Building
+
+https://mtansari8765lab.github.io/trade-calc/
+
+Key pages:
+- [About — Dr.Building](https://mtansari8765lab.github.io/trade-calc/about.html)
+- [Asphalt Calculator — How Many Tons for a Driveway?](https://mtansari8765lab.github.io/trade-calc/calculators/asphalt-calculator/)
+- [Attic Insulation Calculator — How Much Insulation Do I Need?](https://mtansari8765lab.github.io/trade-calc/calculators/attic-insulation-calculator/)
+- [Baseboard Calculator — How Much Baseboard Do I Need?](https://mtansari8765lab.github.io/trade-calc/calculators/baseboard-calculator/)
+- [Board Foot Calculator — Price & Lumber Cost](https://mtansari8765lab.github.io/trade-calc/calculators/board-foot-calculator/)
+- [Brick Calculator — How Many Bricks Do I Need?](https://mtansari8765lab.github.io/trade-calc/calculators/brick-calculator/)
+- [Carpet Calculator — How Much Carpet Do I Need?](https://mtansari8765lab.github.io/trade-calc/calculators/carpet-calculator/)
+- [Concrete Block Calculator — How Many Blocks Do I Need?](https://mtansari8765lab.github.io/trade-calc/calculators/concrete-block-calculator/)
+- [Concrete Calculator — How Much Concrete Do I Need?](https://mtansari8765lab.github.io/trade-calc/calculators/concrete-calculator/)
+- [Deck Cost Estimator — Cost to Build a Deck](https://mtansari8765lab.github.io/trade-calc/calculators/cost-to-build-deck/)
+- [Concrete Slab Cost Estimator — Cost to Pour a Slab](https://mtansari8765lab.github.io/trade-calc/calculators/cost-to-pour-concrete-slab/)
+- [Roof Replacement Cost Estimator — Cost to Shingle a Roof](https://mtansari8765lab.github.io/trade-calc/calculators/cost-to-shingle-roof/)
+- [Deck Board Calculator — How Many Deck Boards Do I Need?](https://mtansari8765lab.github.io/trade-calc/calculators/deck-board-calculator/)
+- [Deck Stain Calculator — How Many Gallons Do I Need?](https://mtansari8765lab.github.io/trade-calc/calculators/deck-stain-calculator/)
+- [Driveway Sealer Calculator — How Much Sealer Do I Need?](https://mtansari8765lab.github.io/trade-calc/calculators/driveway-sealer-calculator/)
+- [Drywall Calculator — How Many Sheets Do I Need?](https://mtansari8765lab.github.io/trade-calc/calculators/drywall-calculator/)
+- [Epoxy Garage Floor Calculator — Gallons & Flake](https://mtansari8765lab.github.io/trade-calc/calculators/epoxy-garage-floor-calculator/)
+- [Fence Calculator — Pickets, Posts & Rails](https://mtansari8765lab.github.io/trade-calc/calculators/fence-calculator/)
+- [Fence Post Concrete Calculator — Bags Per Post](https://mtansari8765lab.github.io/trade-calc/calculators/fence-post-concrete-calculator/)
+- [Floor Joist Calculator — How Many Floor Joists Do I Need?](https://mtansari8765lab.github.io/trade-calc/calculators/floor-joist-calculator/)

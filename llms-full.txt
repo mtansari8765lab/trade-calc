@@ -1,0 +1,293 @@
+# Dr.Building — full page index
+
+## About — Dr.Building
+https://mtansari8765lab.github.io/trade-calc/about.html
+About Dr.Building: free home-improvement calculators that run entirely in your browser. No signup, no data collection.
+
+## Asphalt Calculator — How Many Tons for a Driveway?
+https://mtansari8765lab.github.io/trade-calc/calculators/asphalt-calculator/
+Free asphalt calculator: enter driveway length, width, and thickness to get square feet, cubic yards, tons of hot-mix asphalt, and coverage per ton.
+
+## Attic Insulation Calculator — How Much Insulation Do I Need?
+https://mtansari8765lab.github.io/trade-calc/calculators/attic-insulation-calculator/
+Free attic insulation calculator: enter attic size, current and target R-value to get inches to add and bags or rolls needed, by product type.
+
+## Baseboard Calculator — How Much Baseboard Do I Need?
+https://mtansari8765lab.github.io/trade-calc/calculators/baseboard-calculator/
+Free baseboard calculator: enter room length, width, and door count to get net linear feet, feet to order with waste, and sticks of baseboard to buy.
+
+## Board Foot Calculator — Price & Lumber Cost
+https://mtansari8765lab.github.io/trade-calc/calculators/board-foot-calculator/
+Calculate board foot price free: enter thickness, width, length, board count and price per board foot to get total board feet and lumber cost. No sign-up.
+
+## Brick Calculator — How Many Bricks Do I Need?
+https://mtansari8765lab.github.io/trade-calc/calculators/brick-calculator/
+Free brick calculator: enter wall size and wythe to get brick count and mortar bags needed, with a waste allowance.
+
+## Carpet Calculator — How Much Carpet Do I Need?
+https://mtansari8765lab.github.io/trade-calc/calculators/carpet-calculator/
+Free carpet calculator: enter room dimensions and roll width to get square yards, linear feet, and order quantity with a waste allowance.
+
+## Concrete Block Calculator — How Many Blocks Do I Need?
+https://mtansari8765lab.github.io/trade-calc/calculators/concrete-block-calculator/
+Free concrete block calculator: enter wall dimensions to get the number of CMU blocks and mortar bags needed, with a waste allowance.
+
+## Concrete Calculator — How Much Concrete Do I Need?
+https://mtansari8765lab.github.io/trade-calc/calculators/concrete-calculator/
+Free concrete calculator: enter slab size to get cubic yards, cubic feet and 60/80 lb bag counts, with waste allowance included.
+
+## Deck Cost Estimator — Cost to Build a Deck
+https://mtansari8765lab.github.io/trade-calc/calculators/cost-to-build-deck/
+Estimate deck building cost: enter deck size and local cost per square foot for a materials estimate and typical installed price range.
+
+## Concrete Slab Cost Estimator — Cost to Pour a Slab
+https://mtansari8765lab.github.io/trade-calc/calculators/cost-to-pour-concrete-slab/
+Estimate the cost to pour a concrete slab: enter dimensions and local price per yard for a materials estimate plus a typical all-in cost range.
+
+## Roof Replacement Cost Estimator — Cost to Shingle a Roof
+https://mtansari8765lab.github.io/trade-calc/calculators/cost-to-shingle-roof/
+Estimate roof replacement cost: enter roof size and pitch plus local cost per square for a materials estimate and typical installed price range.
+
+## Deck Board Calculator — How Many Deck Boards Do I Need?
+https://mtansari8765lab.github.io/trade-calc/calculators/deck-board-calculator/
+Free deck board calculator: enter deck dimensions, board width, and board length to get the number of decking boards needed with waste allowance.
+
+## Deck Stain Calculator — How Many Gallons Do I Need?
+https://mtansari8765lab.github.io/trade-calc/calculators/deck-stain-calculator/
+Free deck stain calculator: enter deck size, coats, surface coverage, and railing allowance to get gallons of stain needed.
+
+## Driveway Sealer Calculator — How Much Sealer Do I Need?
+https://mtansari8765lab.github.io/trade-calc/calculators/driveway-sealer-calculator/
+Free driveway sealer calculator: enter driveway size, coats, and coverage to get gallons of sealer and the number of 5-gallon buckets to buy.
+
+## Drywall Calculator — How Many Sheets Do I Need?
+https://mtansari8765lab.github.io/trade-calc/calculators/drywall-calculator/
+Free drywall calculator: enter total wall area to get the number of 4x8, 4x10, or 4x12 drywall sheets needed, including a waste allowance.
+
+## Epoxy Garage Floor Calculator — Gallons & Flake
+https://mtansari8765lab.github.io/trade-calc/calculators/epoxy-garage-floor-calculator/
+Free epoxy garage floor calculator: enter floor size, coats, and coverage to get gallons of epoxy, optional flake weight, and kit equivalents.
+
+## Fence Calculator — Pickets, Posts & Rails
+https://mtansari8765lab.github.io/trade-calc/calculators/fence-calculator/
+Free picket fence calculator: enter fence length, picket width and post spacing to get exact picket, post and rail counts for a wood privacy fence.
+
+## Fence Post Concrete Calculator — Bags Per Post
+https://mtansari8765lab.github.io/trade-calc/calculators/fence-post-concrete-calculator/
+Free fence post concrete calculator: hole size and post size in, concrete volume and 80, 60 or 40 lb bag counts out, with a waste allowance.
+
+## Floor Joist Calculator — How Many Floor Joists Do I Need?
+https://mtansari8765lab.github.io/trade-calc/calculators/floor-joist-calculator/
+Free floor joist calculator: enter floor width and joist spacing to get the joist count, rim boards, and total lumber length for your floor frame.
+
+## Grass Seed Calculator — How Much Grass Seed Do I Need?
+https://mtansari8765lab.github.io/trade-calc/calculators/grass-seed-calculator/
+Free grass seed calculator: enter lawn size and grass type to get pounds of seed for a new lawn or overseeding, by seeding rate.
+
+## Gravel Calculator — Cubic Yards & Tons for Driveways
+https://mtansari8765lab.github.io/trade-calc/calculators/gravel-calculator/
+Free gravel calculator: enter area and depth to get cubic yards and tons of gravel, crushed stone, or aggregate needed for driveways and paths.
+
+## Grout Calculator — How Much Grout Do I Need?
+https://mtansari8765lab.github.io/trade-calc/calculators/grout-calculator/
+Free grout calculator: enter your tile area, tile size, joint width and depth to get grout weight in pounds and the number of bags to buy, sanded or unsanded.
+
+## Gutter Calculator — Linear Feet, Sections & Downspouts
+https://mtansari8765lab.github.io/trade-calc/calculators/gutter-calculator/
+Free gutter calculator: enter total guttered roof-edge length to get linear feet, 10-ft sections, downspouts, and hangers needed.
+
+## House Construction Cost Estimator — Itemized Build Budget
+https://mtansari8765lab.github.io/trade-calc/calculators/house-construction-cost-estimator/
+Estimate house construction cost: enter floor area, floors, and per-square-foot rates for an itemized build budget with contingency. Not a quote.
+
+## All Calculators — Dr.Building
+https://mtansari8765lab.github.io/trade-calc/calculators/
+Browse all 45 free Dr.Building calculators: concrete, lumber, roofing, drywall, paint, tile, deck, fence, mulch, gravel, and project cost estimators.
+
+## Laminate Flooring Calculator — How Many Boxes Do I Need?
+https://mtansari8765lab.github.io/trade-calc/calculators/laminate-flooring-calculator/
+Free laminate flooring calculator: enter room size, box coverage, and layout waste to get boxes to buy and underlayment area.
+
+## Mortar Calculator — How Many Bags of Mortar Do I Need?
+https://mtansari8765lab.github.io/trade-calc/calculators/mortar-calculator/
+Free mortar calculator: enter wall area and unit type to get bricks or blocks and the number of 80 lb bags of mortar mix to buy, with waste.
+
+## Mulch Calculator — Cubic Yards & Bags
+https://mtansari8765lab.github.io/trade-calc/calculators/mulch-calculator/
+Free mulch calculator: enter bed dimensions and depth to get cubic yards (bulk) or bag count for mulch, soil, and compost.
+
+## Paint Calculator — How Much Paint Do I Need?
+https://mtansari8765lab.github.io/trade-calc/calculators/paint-calculator/
+Free paint calculator: enter wall area, number of coats, and coverage to get gallons (and quarts) of paint needed. No more mid-project paint runs.
+
+## Paver Calculator — How Many Pavers Do I Need for a Patio?
+https://mtansari8765lab.github.io/trade-calc/calculators/paver-calculator/
+How many pavers do you need? Free paver calculator: enter patio size and paver dimensions for the exact count with waste, plus gravel and sand in cubic yards.
+
+## Plywood Calculator — How Many Sheets of Plywood Do I Need?
+https://mtansari8765lab.github.io/trade-calc/calculators/plywood-calculator/
+Free plywood calculator: enter length and width to get the number of plywood or OSB sheets to buy, by sheet size and waste allowance.
+
+## Raised Bed Soil Calculator — How Much Soil Per Bed?
+https://mtansari8765lab.github.io/trade-calc/calculators/raised-bed-soil-calculator/
+Free raised bed soil calculator: enter bed size and depth to get soil in cubic feet, cubic yards, and bags, plus a topsoil, compost, and perlite mix split.
+
+## Rebar Calculator — How Much Rebar Do I Need?
+https://mtansari8765lab.github.io/trade-calc/calculators/rebar-calculator/
+Free rebar calculator: enter slab size, bar size and spacing to get bar count, total linear feet, weight, and 20-ft sticks to buy, with a waste allowance.
+
+## Retaining Wall Calculator — How Many Blocks Do I Need?
+https://mtansari8765lab.github.io/trade-calc/calculators/retaining-wall-calculator/
+Free retaining wall calculator: enter wall length, height and block size to get courses, blocks per course, total blocks, caps and order quantity.
+
+## Roof Pitch Calculator — Rise, Run, Angle & Rafter Length
+https://mtansari8765lab.github.io/trade-calc/calculators/roof-pitch-calculator/
+Free roof pitch calculator: enter rise and run, an x:12 pitch, or an angle to get pitch, degrees, slope %, multiplier, rafter length, and roof area.
+
+## Roofing Shingle Calculator — Bundles & Squares
+https://mtansari8765lab.github.io/trade-calc/calculators/roofing-shingle-calculator/
+Free roofing shingle calculator: enter roof dimensions and pitch to get roofing squares, shingle bundles and waste allowance.
+
+## Sand Calculator — How Much Sand Do I Need?
+https://mtansari8765lab.github.io/trade-calc/calculators/sand-calculator/
+Free sand calculator: enter area and depth to get sand in cubic feet, cubic yards, tons, and 50 lb bags for paver bases, sandboxes, and leveling.
+
+## Siding Calculator — How Many Squares Do I Need?
+https://mtansari8765lab.github.io/trade-calc/calculators/siding-calculator/
+Free siding calculator: enter total wall length, height, gables, and openings to get net wall area, squares of siding, and order quantity with waste.
+
+## Sod Calculator — How Much Sod Do I Need?
+https://mtansari8765lab.github.io/trade-calc/calculators/sod-calculator/
+Free sod calculator — how much sod do you need? Enter lawn length and width to get square feet, sod rolls and pallets, with a cutting waste allowance included.
+
+## Sonotube Calculator — Concrete Volume & Bags for Footings
+https://mtansari8765lab.github.io/trade-calc/calculators/sonotube-calculator/
+Free sonotube calculator: enter tube diameter, depth, and count to get cubic feet, cubic yards, and bags of concrete mix needed for deck and post footings.
+
+## Stair Calculator — Rise, Run & Stringer Length
+https://mtansari8765lab.github.io/trade-calc/calculators/stair-calculator/
+Free stair calculator: enter your total rise to get riser count, actual riser height, tread count, total run, and stringer length — with building-code checks.
+
+## Tile Calculator — How Many Floor Tiles Do I Need?
+https://mtansari8765lab.github.io/trade-calc/calculators/tile-calculator/
+Free tile calculator: enter floor dimensions and tile size to get the number of tiles needed with waste allowance for cuts and breakage.
+
+## Topsoil Calculator — How Much Topsoil Do I Need?
+https://mtansari8765lab.github.io/trade-calc/calculators/topsoil-calculator/
+Free topsoil calculator: enter area and depth to get cubic feet, cubic yards, tons, and bag count for lawns, beds, and raised planters.
+
+## Wall Insulation Calculator — Batts & Cellulose
+https://mtansari8765lab.github.io/trade-calc/calculators/wall-insulation-calculator/
+Free wall insulation calculator: wall area minus doors and windows, batts for 2x4 or 2x6 walls, or dense-pack cellulose by weight, with R-values by stud depth.
+
+## Wall Stud Calculator — How Many Studs Do I Need?
+https://mtansari8765lab.github.io/trade-calc/calculators/wall-stud-calculator/
+Free wall stud calculator: enter wall length, spacing, and openings to get stud count, plate lumber, and a buy list with waste allowance.
+
+## Wallpaper Calculator — How Many Rolls Do I Need?
+https://mtansari8765lab.github.io/trade-calc/calculators/wallpaper-calculator/
+Free wallpaper calculator: enter wall length, height, roll size and pattern repeat to get strips needed, strips per roll, and rolls to buy.
+
+## Contact — Dr.Building
+https://mtansari8765lab.github.io/trade-calc/contact.html
+Contact Dr.Building: report calculator errors, suggest new calculators, or ask questions.
+
+## How Many Bags of Mortar Do I Need? Brick & Block Guide
+https://mtansari8765lab.github.io/trade-calc/guides/how-many-bags-of-mortar-do-i-need/
+Mortar bag math made simple: the bag-rate formula, Quikrete yields per bag, mortar types, and worked examples for brick and block walls.
+
+## How Many Bricks Do I Need? Wall Math & Mortar Guide
+https://mtansari8765lab.github.io/trade-calc/guides/how-many-bricks-do-i-need/
+Brick estimating made simple: bricks per square foot, single vs double wythe, mortar bags, and a worked 20x6 wall example.
+
+## How Many Floor Joists Do I Need? Count, Spacing & Span Guide
+https://mtansari8765lab.github.io/trade-calc/guides/how-many-floor-joists-do-i-need/
+Floor joist math made simple: the count formula, spacing choices, rim joists, and span-table warnings, with worked examples.
+
+## How Many Retaining Wall Blocks Do I Need?
+https://mtansari8765lab.github.io/trade-calc/guides/how-many-retaining-wall-blocks-do-i-need/
+Retaining wall block math made simple: courses, blocks per course, buried courses, caps, drainage, and the 4-foot engineering line, with a worked example.
+
+## How Many Sheets of Plywood Do I Need?
+https://mtansari8765lab.github.io/trade-calc/guides/how-many-sheets-of-plywood-do-i-need/
+Plywood sheet math made simple: the area-divided-by-sheet formula, sheet sizes, layout waste, and worked examples for subfloors and sheathing.
+
+## How Many Studs Do I Need? Wall Framing & Plate Math
+https://mtansari8765lab.github.io/trade-calc/guides/how-many-studs-do-i-need/
+Wall stud math made simple: the stud formula, 16 vs 24 inch spacing, plate lumber, opening studs, and a worked 12-foot wall example.
+
+## How Much Asphalt Do I Need for a Driveway? Tons Guide
+https://mtansari8765lab.github.io/trade-calc/guides/how-much-asphalt-do-i-need-for-a-driveway/
+Asphalt estimating made simple: the tonnage formula, thickness choices, coverage per ton, base prep, and worked driveway examples.
+
+## How Much Baseboard Do I Need?
+https://mtansari8765lab.github.io/trade-calc/guides/how-much-baseboard-do-i-need/
+Baseboard math made simple: the perimeter-minus-doors formula, door deductions, corner waste, and worked examples, with stick counts.
+
+## How Much Concrete for Sonotubes? Volume & Bags Guide
+https://mtansari8765lab.github.io/trade-calc/guides/how-much-concrete-for-sonotubes/
+Sonotube concrete math made simple: cylinder volume, tube sizing, frost depth, bag yields, and the ready-mix break-even, with worked examples.
+
+## How Much Deck Stain Do I Need? Gallons & Coats Guide
+https://mtansari8765lab.github.io/trade-calc/guides/how-much-deck-stain-do-i-need/
+Deck stain math made simple: coverage by surface, coats, railing allowance, prep, and worked deck examples.
+
+## How Much Driveway Sealer Do I Need? Gallons & Buckets Guide
+https://mtansari8765lab.github.io/trade-calc/guides/how-much-driveway-sealer-do-i-need/
+Driveway sealer math made simple: the area-times-coats formula, coverage by surface condition, prep, and worked examples.
+
+## How Much Epoxy for a Garage Floor? Gallons & Kits Guide
+https://mtansari8765lab.github.io/trade-calc/guides/how-much-epoxy-for-a-garage-floor/
+Epoxy garage floor math made simple: coats, coverage per gallon, flake, kit equivalents, prep, and worked garage examples.
+
+## How Much Grass Seed Do I Need? Rates & Worked Examples
+https://mtansari8765lab.github.io/trade-calc/guides/how-much-grass-seed-do-i-need/
+Grass seed math made simple: the area-times-rate formula, seeding rates by grass type, new lawn vs overseeding, and worked examples.
+
+## How Much Grout Do I Need? Tile Size, Joints & Bags Guide
+https://mtansari8765lab.github.io/trade-calc/guides/how-much-grout-do-i-need/
+Grout math made simple: the joint-share formula, sanded vs unsanded, coverage by tile size, and worked examples.
+
+## How Much Gutter Do I Need? Length & Downspouts Guide
+https://mtansari8765lab.github.io/trade-calc/guides/how-much-gutter-do-i-need/
+Gutter estimating made simple: measuring roof edges, downspout spacing, 5-inch vs 6-inch sizing, sections, and worked house examples.
+
+## How Much Laminate Flooring Do I Need? Boxes & Waste Guide
+https://mtansari8765lab.github.io/trade-calc/guides/how-much-laminate-flooring-do-i-need/
+Laminate estimating made simple: box coverage, layout waste by pattern, underlayment, acclimation, and worked room examples.
+
+## How Much Rebar Do I Need? Sizing, Spacing & Slab Example
+https://mtansari8765lab.github.io/trade-calc/guides/how-much-rebar-do-i-need/
+Estimate rebar for a concrete slab: bar sizes and weights, spacing rules, and a worked 10x10 ft example with total linear feet, sticks, and cost.
+
+## How Much Sand Do I Need? Yards, Tons & Bags Guide
+https://mtansari8765lab.github.io/trade-calc/guides/how-much-sand-do-i-need/
+Sand math made simple: the volume formula, depth by project, bagged vs bulk, and worked examples for pavers, sandboxes, and leveling.
+
+## How Much Siding Do I Need? Squares & Openings Guide
+https://mtansari8765lab.github.io/trade-calc/guides/how-much-siding-do-i-need/
+Siding estimating made simple: squares, measuring walls, deducting openings, gables, waste, and trim, with a worked house example.
+
+## How Much Soil Do I Need for a Raised Bed? Volume & Mix Guide
+https://mtansari8765lab.github.io/trade-calc/guides/how-much-soil-do-i-need-for-a-raised-bed/
+Raised bed soil math made simple: the volume formula, inside dimensions, the 60/30/10 mix, settling, and worked examples.
+
+## How Much Topsoil Do I Need? Yards, Tons & Bags Guide
+https://mtansari8765lab.github.io/trade-calc/guides/how-much-topsoil-do-i-need/
+Topsoil estimating made simple: the cubic-yard formula, depth targets by project, bags vs bulk, and worked lawn and bed examples.
+
+## How Much Wallpaper Do I Need? Roll Math & Measuring Guide
+https://mtansari8765lab.github.io/trade-calc/guides/how-much-wallpaper-do-i-need/
+Wallpaper estimating done right: how to measure walls, single vs double rolls, pattern repeat waste, and a worked room example with roll counts.
+
+## Dr.Building — Free Home Improvement & Trades Calculators
+https://mtansari8765lab.github.io/trade-calc/
+Free calculators for DIYers, homeowners & pros: concrete, lumber, roofing, drywall, paint, tile, decking, fencing, mulch, gravel & cost estimators. No signup.
+
+## Privacy Policy — Dr.Building
+https://mtansari8765lab.github.io/trade-calc/privacy.html
+Dr.Building privacy policy: calculators run in your browser; we collect no inputs. Google Analytics and approved Google AdSense cookie and consent disclosure.
+
+## Terms of Use — Dr.Building
+https://mtansari8765lab.github.io/trade-calc/terms.html
+Dr.Building terms of use: calculators are planning estimates, not professional advice. No warranty.
