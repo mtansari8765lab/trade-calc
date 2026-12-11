@@ -1,9 +1,14 @@
 # Dr.Building
 
-https://mtansari8765lab.github.io/trade-calc/
+> Free home improvement and trades calculators that run entirely in your browser. No sign-up. Each calculator shows its formula, a worked example, and common mistakes.
 
-Key pages:
-- [About — Dr.Building](https://mtansari8765lab.github.io/trade-calc/about.html)
+Home: https://mtansari8765lab.github.io/trade-calc/
+
+Full page index with descriptions: https://mtansari8765lab.github.io/trade-calc/llms-full.txt
+
+## Calculators
+
+- [All Calculators — Dr.Building](https://mtansari8765lab.github.io/trade-calc/calculators/)
 - [Asphalt Calculator — How Many Tons for a Driveway?](https://mtansari8765lab.github.io/trade-calc/calculators/asphalt-calculator/)
 - [Attic Insulation Calculator — How Much Insulation Do I Need?](https://mtansari8765lab.github.io/trade-calc/calculators/attic-insulation-calculator/)
 - [Baseboard Calculator — How Much Baseboard Do I Need?](https://mtansari8765lab.github.io/trade-calc/calculators/baseboard-calculator/)
@@ -12,10 +17,9 @@ Key pages:
 - [Carpet Calculator — How Much Carpet Do I Need?](https://mtansari8765lab.github.io/trade-calc/calculators/carpet-calculator/)
 - [Concrete Block Calculator — How Many Blocks Do I Need?](https://mtansari8765lab.github.io/trade-calc/calculators/concrete-block-calculator/)
 - [Concrete Calculator — How Much Concrete Do I Need?](https://mtansari8765lab.github.io/trade-calc/calculators/concrete-calculator/)
-- [Deck Cost Estimator — Cost to Build a Deck](https://mtansari8765lab.github.io/trade-calc/calculators/cost-to-build-deck/)
 - [Concrete Slab Cost Estimator — Cost to Pour a Slab](https://mtansari8765lab.github.io/trade-calc/calculators/cost-to-pour-concrete-slab/)
-- [Roof Replacement Cost Estimator — Cost to Shingle a Roof](https://mtansari8765lab.github.io/trade-calc/calculators/cost-to-shingle-roof/)
 - [Deck Board Calculator — How Many Deck Boards Do I Need?](https://mtansari8765lab.github.io/trade-calc/calculators/deck-board-calculator/)
+- [Deck Cost Estimator — Cost to Build a Deck](https://mtansari8765lab.github.io/trade-calc/calculators/cost-to-build-deck/)
 - [Deck Stain Calculator — How Many Gallons Do I Need?](https://mtansari8765lab.github.io/trade-calc/calculators/deck-stain-calculator/)
 - [Driveway Sealer Calculator — How Much Sealer Do I Need?](https://mtansari8765lab.github.io/trade-calc/calculators/driveway-sealer-calculator/)
 - [Drywall Calculator — How Many Sheets Do I Need?](https://mtansari8765lab.github.io/trade-calc/calculators/drywall-calculator/)
@@ -23,3 +27,63 @@ Key pages:
 - [Fence Calculator — Pickets, Posts & Rails](https://mtansari8765lab.github.io/trade-calc/calculators/fence-calculator/)
 - [Fence Post Concrete Calculator — Bags Per Post](https://mtansari8765lab.github.io/trade-calc/calculators/fence-post-concrete-calculator/)
 - [Floor Joist Calculator — How Many Floor Joists Do I Need?](https://mtansari8765lab.github.io/trade-calc/calculators/floor-joist-calculator/)
+- [Grass Seed Calculator — How Much Grass Seed Do I Need?](https://mtansari8765lab.github.io/trade-calc/calculators/grass-seed-calculator/)
+- [Gravel Calculator — Cubic Yards & Tons for Driveways](https://mtansari8765lab.github.io/trade-calc/calculators/gravel-calculator/)
+- [Grout Calculator — How Much Grout Do I Need?](https://mtansari8765lab.github.io/trade-calc/calculators/grout-calculator/)
+- [Gutter Calculator — Linear Feet, Sections & Downspouts](https://mtansari8765lab.github.io/trade-calc/calculators/gutter-calculator/)
+- [House Construction Cost Estimator — Itemized Build Budget](https://mtansari8765lab.github.io/trade-calc/calculators/house-construction-cost-estimator/)
+- [Laminate Flooring Calculator — How Many Boxes Do I Need?](https://mtansari8765lab.github.io/trade-calc/calculators/laminate-flooring-calculator/)
+- [Mortar Calculator — How Many Bags of Mortar Do I Need?](https://mtansari8765lab.github.io/trade-calc/calculators/mortar-calculator/)
+- [Mulch Calculator — Cubic Yards & Bags](https://mtansari8765lab.github.io/trade-calc/calculators/mulch-calculator/)
+- [Paint Calculator — How Much Paint Do I Need?](https://mtansari8765lab.github.io/trade-calc/calculators/paint-calculator/)
+- [Paver Calculator — How Many Pavers Do I Need for a Patio?](https://mtansari8765lab.github.io/trade-calc/calculators/paver-calculator/)
+- [Plywood Calculator — How Many Sheets of Plywood Do I Need?](https://mtansari8765lab.github.io/trade-calc/calculators/plywood-calculator/)
+- [Raised Bed Soil Calculator — How Much Soil Per Bed?](https://mtansari8765lab.github.io/trade-calc/calculators/raised-bed-soil-calculator/)
+- [Rebar Calculator — How Much Rebar Do I Need?](https://mtansari8765lab.github.io/trade-calc/calculators/rebar-calculator/)
+- [Retaining Wall Calculator — How Many Blocks Do I Need?](https://mtansari8765lab.github.io/trade-calc/calculators/retaining-wall-calculator/)
+- [Roof Pitch Calculator — Rise, Run, Angle & Rafter Length](https://mtansari8765lab.github.io/trade-calc/calculators/roof-pitch-calculator/)
+- [Roof Replacement Cost Estimator — Cost to Shingle a Roof](https://mtansari8765lab.github.io/trade-calc/calculators/cost-to-shingle-roof/)
+- [Roofing Shingle Calculator — Bundles & Squares](https://mtansari8765lab.github.io/trade-calc/calculators/roofing-shingle-calculator/)
+- [Sand Calculator — Cubic Yards, Tons & Bags](https://mtansari8765lab.github.io/trade-calc/calculators/sand-calculator/)
+- [Siding Calculator — How Many Squares Do I Need?](https://mtansari8765lab.github.io/trade-calc/calculators/siding-calculator/)
+- [Sod Calculator — How Much Sod Do I Need?](https://mtansari8765lab.github.io/trade-calc/calculators/sod-calculator/)
+- [Sonotube Calculator — Concrete Volume & Bags for Footings](https://mtansari8765lab.github.io/trade-calc/calculators/sonotube-calculator/)
+- [Stair Calculator — Rise, Run & Stringer Length](https://mtansari8765lab.github.io/trade-calc/calculators/stair-calculator/)
+- [Tile Calculator — How Many Floor Tiles Do I Need?](https://mtansari8765lab.github.io/trade-calc/calculators/tile-calculator/)
+- [Topsoil Calculator — How Much Topsoil Do I Need?](https://mtansari8765lab.github.io/trade-calc/calculators/topsoil-calculator/)
+- [Wall Insulation Calculator — Batts & Cellulose](https://mtansari8765lab.github.io/trade-calc/calculators/wall-insulation-calculator/)
+- [Wall Stud Calculator — How Many Studs Do I Need?](https://mtansari8765lab.github.io/trade-calc/calculators/wall-stud-calculator/)
+- [Wallpaper Calculator — How Many Rolls Do I Need?](https://mtansari8765lab.github.io/trade-calc/calculators/wallpaper-calculator/)
+
+## Guides
+
+- [How Many Bags of Mortar Do I Need? Brick & Block Guide](https://mtansari8765lab.github.io/trade-calc/guides/how-many-bags-of-mortar-do-i-need/)
+- [How Many Bricks Do I Need? Wall Math & Mortar Guide](https://mtansari8765lab.github.io/trade-calc/guides/how-many-bricks-do-i-need/)
+- [How Many Floor Joists Do I Need? Count, Spacing & Span Guide](https://mtansari8765lab.github.io/trade-calc/guides/how-many-floor-joists-do-i-need/)
+- [How Many Retaining Wall Blocks Do I Need?](https://mtansari8765lab.github.io/trade-calc/guides/how-many-retaining-wall-blocks-do-i-need/)
+- [How Many Sheets of Plywood Do I Need?](https://mtansari8765lab.github.io/trade-calc/guides/how-many-sheets-of-plywood-do-i-need/)
+- [How Many Studs Do I Need? Wall Framing & Plate Math](https://mtansari8765lab.github.io/trade-calc/guides/how-many-studs-do-i-need/)
+- [How Much Asphalt Do I Need for a Driveway? Tons Guide](https://mtansari8765lab.github.io/trade-calc/guides/how-much-asphalt-do-i-need-for-a-driveway/)
+- [How Much Baseboard Do I Need?](https://mtansari8765lab.github.io/trade-calc/guides/how-much-baseboard-do-i-need/)
+- [How Much Concrete for Sonotubes? Volume & Bags Guide](https://mtansari8765lab.github.io/trade-calc/guides/how-much-concrete-for-sonotubes/)
+- [How Much Deck Stain Do I Need? Gallons & Coats Guide](https://mtansari8765lab.github.io/trade-calc/guides/how-much-deck-stain-do-i-need/)
+- [How Much Driveway Sealer Do I Need? Gallons & Buckets Guide](https://mtansari8765lab.github.io/trade-calc/guides/how-much-driveway-sealer-do-i-need/)
+- [How Much Epoxy for a Garage Floor? Gallons & Kits Guide](https://mtansari8765lab.github.io/trade-calc/guides/how-much-epoxy-for-a-garage-floor/)
+- [How Much Grass Seed Do I Need? Rates & Worked Examples](https://mtansari8765lab.github.io/trade-calc/guides/how-much-grass-seed-do-i-need/)
+- [How Much Grout Do I Need? Tile Size, Joints & Bags Guide](https://mtansari8765lab.github.io/trade-calc/guides/how-much-grout-do-i-need/)
+- [How Much Gutter Do I Need? Length & Downspouts Guide](https://mtansari8765lab.github.io/trade-calc/guides/how-much-gutter-do-i-need/)
+- [How Much Laminate Flooring Do I Need? Boxes & Waste Guide](https://mtansari8765lab.github.io/trade-calc/guides/how-much-laminate-flooring-do-i-need/)
+- [How Much Rebar Do I Need? Sizing, Spacing & Slab Example](https://mtansari8765lab.github.io/trade-calc/guides/how-much-rebar-do-i-need/)
+- [How Much Sand Do I Need? Depth & Planning Guide](https://mtansari8765lab.github.io/trade-calc/guides/how-much-sand-do-i-need/)
+- [How Much Siding Do I Need? Squares & Openings Guide](https://mtansari8765lab.github.io/trade-calc/guides/how-much-siding-do-i-need/)
+- [How Much Soil Do I Need for a Raised Bed? Volume & Mix Guide](https://mtansari8765lab.github.io/trade-calc/guides/how-much-soil-do-i-need-for-a-raised-bed/)
+- [How Much Topsoil Do I Need? Yards, Tons & Bags Guide](https://mtansari8765lab.github.io/trade-calc/guides/how-much-topsoil-do-i-need/)
+- [How Much Wallpaper Do I Need? Roll Math & Measuring Guide](https://mtansari8765lab.github.io/trade-calc/guides/how-much-wallpaper-do-i-need/)
+
+## Site
+
+- [About — Dr.Building](https://mtansari8765lab.github.io/trade-calc/about.html)
+- [Contact — Dr.Building](https://mtansari8765lab.github.io/trade-calc/contact.html)
+- [Dr.Building — Free Home Improvement & Trades Calculators](https://mtansari8765lab.github.io/trade-calc/)
+- [Privacy Policy — Dr.Building](https://mtansari8765lab.github.io/trade-calc/privacy.html)
+- [Terms of Use — Dr.Building](https://mtansari8765lab.github.io/trade-calc/terms.html)
