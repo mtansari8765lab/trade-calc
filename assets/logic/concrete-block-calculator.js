@@ -31,12 +31,21 @@
     var area = L * H;
     var exact = area * per;
     var order = ceilE(exact * (1 + waste));
-    var mortar = ceilE(order / 35);
+    // Mortar is based on blocks laid (exact), not the waste-inflated order count.
+    // Premixed mortar mix (sand in the bag): ~12 standard 8x8x16 in blocks per
+    // 80-lb bag (Sakrete Type S / QUIKRETE Mortar Mix No. 1102 yields). Scaled by
+    // face area for other block sizes via standard-block equivalents (area x 1.125).
+    // Masonry cement (sand added separately): ~30 hollow units per 70-lb bag (CMHA).
+    var stdEquiv = area * 1.125;
+    var mortar = ceilE(stdEquiv / 12);
+    var cement = ceilE(stdEquiv / 30);
     var out = '<strong>Wall area:</strong> ' + round(area, 0) + ' sq ft' +
       '<br><strong>Blocks needed:</strong> ' + order +
       ' <span style="color:#5b6b82">(' + round(exact, 0) + ' exact + ' + v.waste + '% waste)</span>' +
-      '<br><strong>Mortar:</strong> ' + mortar + ' bag' + (mortar === 1 ? '' : 's') +
-      ' <span style="color:#5b6b82">(80 lb, ~35 blocks per bag)</span>';
+      '<br><strong>Mortar (premixed mix):</strong> ' + mortar + ' bag' + (mortar === 1 ? '' : 's') +
+      ' <span style="color:#5b6b82">(80 lb, ~12 standard blocks per bag, on blocks laid)</span>' +
+      '<br><strong>Or masonry cement:</strong> ' + cement + ' bag' + (cement === 1 ? '' : 's') +
+      ' <span style="color:#5b6b82">(70 lb, ~30 blocks per bag, plus sand: 1 ton per 8 bags)</span>';
     if (v.price !== '') {
       var p = num(v.price, 'Price per block');
       if (p < 0) { throw new Error('Price per block cannot be negative.'); }
