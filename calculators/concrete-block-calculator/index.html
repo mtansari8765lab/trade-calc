@@ -36,7 +36,7 @@
       {
         "@type": "Question",
         "name": "How many concrete blocks do I need for a 10x8 wall?",
-        "acceptedAnswer": { "@type": "Answer", "text": "A 10×8 ft wall is 80 sq ft × 1.125 blocks per sq ft = 90 blocks exact — order 99 with a 10% waste allowance, plus 3 bags of mortar." }
+        "acceptedAnswer": { "@type": "Answer", "text": "A 10×8 ft wall is 80 sq ft × 1.125 blocks per sq ft = 90 blocks exact — order 99 with a 10% waste allowance, plus 8 bags of premixed mortar mix (80 lb, ~12 standard blocks per bag, based on the 90 blocks laid)." }
       },
       {
         "@type": "Question",
@@ -46,7 +46,7 @@
       {
         "@type": "Question",
         "name": "How much mortar do I need for concrete blocks?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Roughly one 80-lb bag of mortar per 35 blocks. A 99-block wall needs about 3 bags." }
+        "acceptedAnswer": { "@type": "Answer", "text": "It depends on the bag type: an 80-lb bag of premixed mortar mix (sand included) lays about 12 standard 8×8×16 in blocks, so a wall laying 90 blocks needs about 8 bags. A 70-lb bag of masonry cement (sand added separately, 1 ton per 8 bags) lays roughly 30 blocks, so the same wall needs about 3 bags plus sand." }
       },
       {
         "@type": "Question",
@@ -155,11 +155,11 @@
       <h2 id="about-calc">About this concrete block calculator</h2>
       <p>Concrete masonry units (CMU, usually just called concrete blocks) are sized so the math stays simple: a standard 8×8×16-inch block has a face of 128 square inches, and once the 3/8-inch mortar joint is counted in the nominal size, it works out to <strong>1.125 blocks per square foot</strong> of wall. Multiply wall area by 1.125, add waste, and you have the order.</p>
       <p>Waste covers cut blocks at corners, ends, and around openings — plus the occasional block that cracks when you look at it wrong. Ten percent is the standard allowance; use 15% for walls with many corners or openings, and remember that half-blocks for running bond are cut from full blocks, not bought separately.</p>
-      <p>Mortar runs roughly one 80-lb bag per 35 blocks for standard blockwork. That covers bed and head joints at normal thickness; thicker joints or sloppy blockwork drink more. If your wall is structural — foundation, retaining, or load-bearing — the block count is the easy part: reinforcement, grout fill, and footing design need engineering, and this calculator does not do that.</p>
+      <p>Mortar depends on the bag type. An 80-lb bag of <strong>premixed mortar mix</strong> (sand already in the bag) lays about <strong>12 standard 8×8×16 in blocks</strong> — the published yield for Sakrete Type S and QUIKRETE Mortar Mix No. 1102. A 70-lb bag of <strong>masonry cement</strong> (you add the sand, about 1 ton per 8 bags) lays roughly <strong>30 hollow units</strong> by CMHA's rule of thumb. This calculator reports both, based on the blocks actually laid rather than the waste-inflated order count. Thicker joints or sloppy blockwork drink more; the yield printed on your exact product wins. See our <a href="../../guides/how-many-concrete-blocks-do-i-need/">concrete block guide</a> for the full ordering method. If your wall is structural — foundation, retaining, or load-bearing — the block count is the easy part: reinforcement, grout fill, and footing design need engineering, and this calculator does not do that.</p>
       <h3>Worked example: a 30&#215;8 ft block wall</h3>
-      <p>A 30&#215;8 ft wall is 240 sq ft. Standard 8&#215;8&#215;16 in blocks run 1.125 per sq ft: 240 &#215; 1.125 = <strong>270 blocks exact</strong>. With 10% waste: 270 &#215; 1.10 = <strong>297 blocks</strong>. Mortar: 297 &#247; 35 = 8.49, rounded up to <strong>9 bags</strong> of 80-lb mortar.</p>
+      <p>A 30&#215;8 ft wall is 240 sq ft. Standard 8&#215;8&#215;16 in blocks run 1.125 per sq ft: 240 &#215; 1.125 = <strong>270 blocks exact</strong>. With 10% waste: 270 &#215; 1.10 = <strong>297 blocks</strong>. Mortar (premixed mix): 270 blocks laid &#247; 12 per 80-lb bag = 22.5, rounded up to <strong>23 bags</strong> — or 270 &#247; 30 = <strong>9 bags</strong> of 70-lb masonry cement plus sand.</p>
       <h3>Worked example: a 10&#215;8 ft garden wall</h3>
-      <p>A 10&#215;8 ft garden wall is 80 sq ft. Standard 8&#215;8&#215;16 in blocks run 1.125 per sq ft: 80 &#215; 1.125 = <strong>90 blocks exact</strong>. With 10% waste: 90 &#215; 1.10 = <strong>99 blocks</strong>. Mortar: 99 &#247; 35 = 2.83, rounded up to <strong>3 bags</strong> of 80-lb mortar.</p>
+      <p>A 10&#215;8 ft garden wall is 80 sq ft. Standard 8&#215;8&#215;16 in blocks run 1.125 per sq ft: 80 &#215; 1.125 = <strong>90 blocks exact</strong>. With 10% waste: 90 &#215; 1.10 = <strong>99 blocks</strong>. Mortar (premixed mix): 90 blocks laid &#247; 12 per 80-lb bag = 7.5, rounded up to <strong>8 bags</strong> — or 90 &#247; 30 = <strong>3 bags</strong> of 70-lb masonry cement plus sand.</p>
       <h2>How to use</h2>
       <ol>
         <li>Measure your <strong>wall length and height</strong> in feet.</li>
@@ -171,14 +171,14 @@
       <h2>Good to know</h2>
       <ul>
         <li>Counts full blocks only — half-blocks for bond patterns are cut from full blocks on site.</li>
-        <li>Mortar estimate (~35 blocks per 80-lb bag) is a planning figure; joint thickness and block absorption vary it.</li>
+        <li>Mortar estimate uses manufacturer/CMHA yields by bag type (~12 standard blocks per 80-lb premixed bag; ~30 per 70-lb masonry-cement bag plus sand); joint thickness and block absorption vary it, and your product's printed yield wins.</li>
         <li>Structural walls (foundations, retaining walls, load-bearing) need engineering for reinforcement and grout — this is a quantity tool only.</li>
       </ul>
     </section>
 
     <section class="prose" aria-labelledby="formula-standards">
       <h2 id="formula-standards">Formula &amp; standards</h2>
-      <p><strong>Formula:</strong> Blocks = wall area × blocks per sq ft for the block size, rounded up; mortar ≈ 1 bag (80 lb) per 35 blocks.</p>
+      <p><strong>Formula:</strong> Blocks = wall area × blocks per sq ft for the block size, rounded up; premixed mortar mix ≈ 1 bag (80 lb) per 12 standard blocks laid; or masonry cement ≈ 1 bag (70 lb) per 30 blocks laid, plus sand at 1 ton per 8 bags.</p>
       <p><strong>Standard:</strong> Standard 8 × 16-in nominal block module (ASTM C90 covers loadbearing concrete masonry units).</p>
       <p><strong>Waste allowance:</strong> Breakage and cuts at corners and openings.</p>
     </section>
@@ -187,7 +187,7 @@
       <h2 id="calc-faq">Frequently asked questions</h2>
       <details>
         <summary>How many concrete blocks do I need for a 10x8 wall?</summary>
-        <p>A 10×8 ft wall is 80 sq ft × 1.125 blocks per sq ft = 90 blocks exact — order 99 with a 10% waste allowance, plus 3 bags of mortar.</p>
+        <p>A 10×8 ft wall is 80 sq ft × 1.125 blocks per sq ft = 90 blocks exact — order 99 with a 10% waste allowance, plus 8 bags of premixed mortar mix (80 lb, ~12 standard blocks per bag, based on the 90 blocks laid).</p>
       </details>
       <details>
         <summary>How many blocks per square foot?</summary>
@@ -195,7 +195,7 @@
       </details>
       <details>
         <summary>How much mortar do I need for concrete blocks?</summary>
-        <p>Roughly one 80-lb bag of mortar per 35 blocks. A 99-block wall needs about 3 bags.</p>
+        <p>It depends on the bag type: an 80-lb bag of premixed mortar mix (sand included) lays about 12 standard 8×8×16 in blocks, so a wall laying 90 blocks needs about 8 bags. A 70-lb bag of masonry cement (sand added separately, 1 ton per 8 bags) lays roughly 30 blocks, so the same wall needs about 3 bags plus sand.</p>
       </details>
       <details>
         <summary>Do I need half blocks?</summary>
